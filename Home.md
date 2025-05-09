@@ -77,6 +77,7 @@ GET (From Ekylibre)
     "attributes": {
       "toolUniqueId": "EPAND01"
       "toolName": "épandeur à fumier 6 m",
+      "workingWidth": 6.0,
       "isWorking": false,
       "distance": 5912.334438816946,
       "totalDistance": 5915.274736441744,
